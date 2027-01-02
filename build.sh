@@ -6,7 +6,7 @@
 #   TextGeek-firefox.zip  Firefox package (Firefox manifest, files at the root, no offscreen page)
 set -euo pipefail
 cd "$(dirname "$0")"
-FILES="background.js ocr.js select.js crop.html crop.js options.html options.js page.css icons vendor"
+FILES="links.js background.js ocr.js select.js crop.html crop.js options.html options.js page.css icons vendor"
 CHROMIUM_ONLY="offscreen.html offscreen.js offscreen-client.js"
 OUT=dist; TMP=$(mktemp -d)
 mkdir -p "$OUT"

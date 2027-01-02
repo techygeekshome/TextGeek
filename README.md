@@ -112,6 +112,8 @@ You can change the shortcut on your browser's extension shortcuts page.
 
 TextGeek has no account, no analytics and makes no network requests of its own. Screenshots and text stay in your browser's memory and are thrown away after use. The only thing it saves is your two settings.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 TextGeek is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.

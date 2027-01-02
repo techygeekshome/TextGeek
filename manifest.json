@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "TextGeek: Copy Text from Images",
   "short_name": "TextGeek",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Drag a box over any picture, video or screenshot and copy the text in it. OCR runs on your computer. Free, private, no tracking.",
   "permissions": [
     "activeTab",
