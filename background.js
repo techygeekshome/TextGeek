@@ -169,3 +169,8 @@ chrome.runtime.onMessage.addListener((msg, sender, send) => {
   if (msg.type === 'tg-cancel') { shots.delete(msg.id); return; }
   if (msg.type === 'tg-again' && sender.tab) { setTimeout(() => startSelect(sender.tab), 150); return; }
 });
+
+// After an update, the page offers "See what's new" once (links.js). Nothing opens by itself.
+chrome.runtime.onInstalled.addListener((d) => {
+  if (d.reason === 'update' && d.previousVersion !== chrome.runtime.getManifest().version) chrome.storage.local.set({ whatsNew: true });
+});
